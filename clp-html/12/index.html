@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <title>HTMLの基礎</title>
+  <meta charset="UTF-8" />
+  <meta name="description" content="ページの説明" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+</head>
+
+<body>
+  <header>
+    <h1>FAQ ページ</h1>
+    <p>このページではよくある質問と回答をまとめています</p>
+  </header>
+  <main>
+    <section>
+      <h2>Q:HTMLとは何か？</h2>
+      <p>A:HTMLはWebページの構造を定義するマークアップ言語です。</p>
+    </section>
+    <section>
+      <h2>Q:CSSとは何か？</h2>
+      <p>A:CSSはWebページの見た目を制御するスタイルシート言語です。</p>
+    </section>
+  </main>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+          "@type": "Question",
+          "name": "HTMLとは何か？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HTMLはWebページの構造を定義するマークアップ言語である。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CSSとは何か？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CSSはWebページの見た目を制御するスタイルシート言語である。"
+          }
+        }
+      ]
+    }
+  </script>
+</body>
+
+</html>
