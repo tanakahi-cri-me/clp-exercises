@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <title>HTMLの基礎</title>
+  <link rel="canonical" href="https://example.com/page/" />
+  <meta charset="UTF-8" />
+  <meta name="description" content="ページの説明" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="HTMLの基礎" />
+  <meta property="og:description" content="ページの説明" />
+  <meta property="og:image" content="https://example.com/image.jpg" />
+  <meta property="og:url" content="https://example.com/" />
+</head>
+
+<body>
+  <header>
+    <h1>HTMLの基礎</h1>
+  </header>
+  <main>
+    <section>
+      <h2>フォーム</h2>
+      <form action="/contact" method="post">
+        <p>
+          <label for="username">お名前</label>
+          <input type="text" id="username" name="username" placeholder="名前を入力" />
+        </p>
+        <p>
+          <label for="email">メールアドレス</label>
+          <input type="email" id="email" name="email" placeholder="メールアドレス" />
+        </p>
+        <div>
+          <label for="category">お問い合わせ種別</label>
+          <select id="category" name="category">
+            <option value="product">製品に関するお問い合わせ</option>
+            <option value="site">サイトに関するお問い合わせ</option>
+          </select>
+        </div>
+        <div>
+          <p>
+            <label for="category">メッセージ</label>
+          </p>
+          <textarea id="message" name="message" rows="4"></textarea>
+        </div>
+        <button type="submit">送信する</button>
+        <button type="reset">リセット</button>
+      </form>
+    </section>
+
+  </main>
+  <footer>
+    <p>&copy; 2026 HTMLの基礎</p>
+  </footer>
+</body>
+
+</html>
