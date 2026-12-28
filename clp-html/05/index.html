@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <title>HTMLの基礎</title>
+  <link rel="canonical" href="https://example.com/page/" />
+  <meta charset="UTF-8" />
+  <meta name="description" content="ページの説明" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="HTMLの基礎" />
+  <meta property="og:description" content="ページの説明" />
+  <meta property="og:image" content="https://example.com/image.jpg" />
+  <meta property="og:url" content="https://example.com/" />
+</head>
+
+<body>
+  <header>
+    <h1>HTMLの基礎</h1>
+    <nav>
+      <ul>
+        <li><a href="/">ホーム</a></li>
+        <li><a href="/about">概要</a></li>
+        <li><a href="/contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <p>段落本文</p>
+    <article>
+      <h2>記事サンプルタイトル</h2>
+      <p>ブログ記事</p>
+      <ul>
+        <!-- ページ内リンク -->
+        <li><a href="#section1">セクション1へ移動</a></li>
+
+        <!-- 別タブで開くリンク -->
+        <li><a href="https://example.com" target="_blank" rel="noopener noreferrer">別タブで開く</a></li>
+      </ul>
+      <section id="section1">
+        <h3>セクション１</h3>
+        <p>セクション１本文</p>
+
+        <!-- 幅と高さを指定する場合 -->
+        <img src="photo.jpg" alt="サンプル画像" width="800" height="600" />
+
+        <!-- 装飾目的で意味を持たない画像の場合 -->
+        <img src="decoration.png" alt="" />
+
+        <!-- グラフ -->
+        <figure>
+          <img src="chart.png" alt="売上推移のグラフ" />
+          <figcaption>2024年度の売上推移</figcaption>
+        </figure>
+      </section>
+
+
+    </article>
+  </main>
+  <footer>
+    <p>&copy; 2026 HTMLの基礎</p>
+  </footer>
+</body>
+
+</html>
